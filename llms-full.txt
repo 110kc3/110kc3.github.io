@@ -35,7 +35,7 @@ Canonical host: https://index.percall.dev — the older `index.kc-it.pl` still a
 ## Other projects on this domain
 
 - https://110kc3.github.io/bankier-street-bets/ — "Giełdowy Express": satirical Buy/Hold/Sell sentiment signals for Polish (GPW) stocks, scored from Bankier.pl forum chatter. Data: https://110kc3.github.io/bankier-street-bets/data/index.json (not investment advice)
-- https://110kc3.github.io/rentgen-ofert/ — dashboard of all house/flat sale listings in the Śląskie voivodeship, aggregated from five portals and cross-referenced with notarial-deed sale prices. Data: https://110kc3.github.io/rentgen-ofert/data/meta.json
+- https://110kc3.github.io/rentgen-ofert/ — dashboard of all house/flat sale listings in the Śląskie voivodeship, aggregated from five portals and cross-referenced with notarial-deed sale prices. Data: https://110kc3.github.io/rentgen-ofert/data/slaskie/meta.json
 - https://110kc3.github.io/puzle/ — "Wykop czy Wyborcza?": daily game — guess which Polish outlet published a headline
 - https://110kc3.github.io/polish-sweepstakes/ — Polish sweepstakes that require no purchase, scraped daily. Data: https://110kc3.github.io/polish-sweepstakes/data/lotteries.json
 
