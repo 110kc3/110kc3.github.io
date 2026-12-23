@@ -45,7 +45,7 @@ Canonical host: https://index.percall.dev — the older `index.kc-it.pl` still a
 - https://kc-it.pl/ — consulting for humans: cloud infrastructure, Kubernetes, and done-for-you agent readability
 - https://stareaparaty.com/ — curated second-hand analog cameras (refreshed daily from OLX) plus film stocks and darkroom gear
 - https://przetargimiejskie.pl/ — history of Polish municipal housing auctions: starting prices, PLN/m², rounds, outcomes; static city pages + JSON data
-- https://gdziebutelkomat.pl/ — live crowdsourced map of deposit-return (bottle) machines in Poland
+- https://gdziebutelkomat.pl/ — planned crowdsourced map of deposit-return (bottle) machines in Poland; not live yet
 
 ## Contact
 
